@@ -1,0 +1,9 @@
+undetected-chromedriver==3.5.4
+selenium==4.15.2
+selenium-stealth==1.0.1
+fake-useragent==1.4.0
+apscheduler==3.10.4
+python-dotenv==1.0.0
+requests==2.31.0
+beautifulsoup4==4.12.2
+pillow==10.0.0
