@@ -1,0 +1,1 @@
+Core Facebook Bot Engine with anti-detection features, login, like, comment, share functionality and complete bot implementation.
